@@ -1,6 +1,5 @@
 from __future__ import unicode_literals
 
-from flask import request, url_for
 from flask_dance.consumer import OAuth2ConsumerBlueprint
 from functools import partial
 from flask.globals import LocalProxy, _lookup_app_object
@@ -35,9 +34,9 @@ def make_dropbox_blueprint(
             view to redirect to after the authentication dance is complete.
             The actual URL will be determined by :func:`flask.url_for`
         login_url (str, optional): the URL path for the ``login`` view.
-            Defaults to ``/github``
+            Defaults to ``/meetup``
         authorized_url (str, optional): the URL path for the ``authorized`` view.
-            Defaults to ``/github/authorized``.
+            Defaults to ``/meetup/authorized``.
         session_class (class, optional): The class to use for creating a
             Requests session. Defaults to
             :class:`~flask_dance.consumer.requests.OAuth2Session`.
